@@ -14,8 +14,8 @@ import PartnershipSection from "../../Components/Partnership/Partnership";
 import NewsletterSection from "../../Components/Form/Newsletter";
 import BlogSection from "../../Components/Blog/blog";
 
-function HomePage(){
-    return(
+function HomePage() {
+    return (
         <>
             <HeadTitle title="Home - Marko - Digital Marketing Agency" />
             <BannerHomeSection />
